@@ -1,21 +1,3 @@
-[env]
-FONT = "JetBrains Mono"
-
-[window]
-dynamic_padding = true
-decorations = "full"
-title = "Alacritty"
-opacity = 0.8
-blur = true
-decorations_theme_variant = "Dark"
-
-[font]
-normal = { family = "JetBrains Mono", style = "Light" }
-bold = { family = "JetBrains Mono", style = "Bold" }
-italic = { family = "JetBrains Mono", style = "Italic" }
-bold_italic = { family = "JetBrains Mono", style = "Bold Italic" }
-size = 16
-
 # Default colors
 [colors.primary]
 background = '#2c2c2c'
@@ -23,6 +5,11 @@ foreground = '#d6d6d6'
 
 dim_foreground    = '#dbdbdb'
 bright_foreground = '#d9d9d9'
+
+# Cursor colors
+[colors.cursor]
+text   = '#2c2c2c'
+cursor = '#d9d9d9'
 
 # Normal colors
 [colors.normal]
@@ -56,6 +43,3 @@ blue    = '#556b79'
 magenta = '#6e4962'
 cyan    = '#5c8482'
 white   = '#828282'
-
-[cursor]
-style = "Beam"
